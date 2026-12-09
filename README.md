@@ -172,7 +172,10 @@ Step 4: Create database and user, grant the user to access the database from K8s
 Step 5: K8s service is up
 
 # Resources:
-Uniview Demo: https://www.youtube.com/channel/UCoTpDHR9JGQHIWfh0XF_5yQ
+
+
+
+Uniview Official page: https://www.computingstack.com/openstack-billing
 
 Uniview install demo with docker-compose: https://youtu.be/KLinQ-vprPk
 
